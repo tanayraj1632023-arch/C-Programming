@@ -1,0 +1,13 @@
+#include<stdio.h>
+int main(){
+    int a,b;
+    int year=0;
+    scanf("%d %d",&a,&b);
+    while(a<=b){
+        a=a*3;
+        b=b*3;
+        year++;
+    }
+    printf("%d\n",year);
+    return 0;
+}
